@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mosgm Ltd | BigChange Strategic Proposal</title>
+    <meta name="description" content="A tailored proposal for Mosgm Ltd outlining the phased implementation for consolidating operational processes into the BigChange platform.">
+    
+    <style>
+        :root {
+            --bc-energy-blue: #0072CE;
+            --bc-navy: #0A2240;
+            --bc-green: #28E289;
+            --bc-orange: #FF6B00;
+            --bc-light-grey: #F4F4F4;
+            --bc-charcoal: #282922;
+            --bc-white: #FFFFFF;
+            --spacing-1: 0.25rem; --spacing-2: 0.5rem; --spacing-4: 1rem;
+            --spacing-6: 1.5rem; --spacing-8: 2rem; --spacing-12: 3rem; --spacing-16: 4rem;
+            --border-radius: 0.75rem;
+            --box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+            --transition-speed: 0.3s;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bc-white);
+            color: var(--bc-charcoal);
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        section { padding: var(--spacing-16) 0; }
+        h1, h2, h3, h4 { color: var(--bc-navy); line-height: 1.2; margin-bottom: var(--spacing-4); }
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        a { color: var(--bc-energy-blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        
+        .section-title { text-align: center; margin-bottom: var(--spacing-12); }
+
+        /* Hero Section */
+        #hero {
+            background-color: var(--bc-navy);
+            color: var(--bc-white);
+            padding: var(--spacing-16) 0;
+            text-align: center;
+        }
+        #hero h1, #hero p { color: var(--bc-white); }
+        #hero .subhead { font-size: 1.25rem; max-width: 800px; margin: 1rem auto 2rem; opacity: 0.9; }
+        .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .btn {
+            display: inline-block; padding: 0.8rem 1.8rem; border-radius: var(--border-radius);
+            font-weight: 700; text-decoration: none; transition: all var(--transition-speed);
+            border: 2px solid transparent; cursor: pointer; font-size: 1rem;
+        }
+        .btn-orange { background-color: var(--bc-orange); color: var(--bc-white); }
+        .btn-secondary { background-color: transparent; color: var(--bc-white); border-color: var(--bc-white); }
+        .btn-secondary:hover { background-color: var(--bc-white); color: var(--bc-navy); }
+
+        /* Current -> Future Section */
+        .infographic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+        .state-card { background-color: var(--bc-light-grey); padding: 2rem; border-radius: var(--border-radius); }
+        .state-card h3 { display: flex; align-items: center; gap: 1rem; }
+        .state-card ul { list-style: none; margin-top: 1.5rem; }
+        .state-card li { padding-left: 2rem; position: relative; margin-bottom: 1rem; }
+        .state-card li::before { content: ''; position: absolute; left: 0; top: 5px; width: 20px; height: 20px; border-radius: 50%; }
+        .state-card.current li::before { background-color: var(--bc-orange); }
+        .state-card.future li::before { background-color: var(--bc-green); }
+
+        /* Timeline */
+        .timeline { position: relative; max-width: 800px; margin: 0 auto; }
+        .timeline::after { content: ''; position: absolute; width: 4px; background-color: var(--bc-energy-blue); top: 0; bottom: 0; left: 24px; }
+        .timeline-item { padding: 10px 40px; position: relative; width: 100%; }
+        .timeline-item::after { content: ''; position: absolute; width: 20px; height: 20px; left: 15px; background-color: var(--bc-white); border: 4px solid var(--bc-orange); top: 24px; border-radius: 50%; z-index: 1; }
+        .timeline-content { padding: 20px 30px; background-color: var(--bc-light-grey); border-radius: 6px; }
+
+        /* Pricing Section */
+        .proposal-wrapper { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .proposal-card { background-color: var(--bc-white); border-radius: var(--border-radius); padding: 2rem; box-shadow: var(--box-shadow); border: 3px solid transparent; text-align: center; position: relative; overflow: hidden; }
+        .proposal-card.deal { border-color: var(--bc-energy-blue); transform: scale(1.02); }
+        .savings-tag { background-color: #dcfce7; color: #166534; font-weight: 700; padding: 0.25rem 1rem; border-radius: 999px; display: inline-block; margin-bottom: 1rem; }
+        .savings-banner { background-color: var(--bc-green); color: var(--bc-navy); font-weight: 800; padding: 0.5rem; font-size: 0.9rem; margin: -2rem -2rem 1.5rem -2rem; }
+        
+        /* Price Graphic */
+        .price-graphic { background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; padding: 12px; margin-bottom: 20px; display: inline-block; min-width: 180px; }
+        .price-old { text-decoration: line-through; color: #9ca3af; font-size: 1.1rem; font-weight: 600; margin-right: 12px; }
+        .price-new { color: var(--bc-energy-blue); font-size: 1.5rem; font-weight: 800; }
+        .price-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: #6b7280; margin-top: 4px; display: block; }
+
+        @media (max-width: 768px) { .infographic-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                    <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange Logo" style="height: 54px;">
+                </div>
+                <h1>Consolidating Operations for Mosgm Ltd</h1>
+                <p class="subhead">A phased approach to solve 80% of operational pain points with 20% of BigChange's core features. Enhancing compliance and connection between the office and the road.</p>
+                <div class="cta-buttons">
+                    <a href="https://app.fireflies.ai/view/Mosgm-Ltd-x-BigChange::01KCRD4Q06C6FYNCKYEF8NB6QD" target="_blank" class="btn btn-orange">Watch Discovery Call</a>
+                    <a href="#deal" class="btn btn-secondary">View Pricing</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="current-future">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Current State vs. Future State</h2>
+                    <p>Moving from manual oversight to a high-compliance digital workflow.</p>
+                </div>
+                <div class="infographic-grid">
+                    <div class="state-card current">
+                        <h3>Current Challenges</h3>
+                        <ul>
+                            <li><strong>Manual Timesheets:</strong> Tim spends hours weekly manually reconciling timesheet data.</li>
+                            <li><strong>System Fragmentation:</strong> Operating with fragmented systems and manual processes leads to data silos and operational inefficiency.</li>
+                            <li><strong>Communication Gaps:</strong> Poor communication between field staff and the back office causes reporting delays and unnecessary follow-up calls.</li>
+                            <li><strong>Compliance Risks:</strong> Difficulty ensuring consistent photo evidence for vehicle checklists and accident reporting.</li>
+                        </ul>
+                    </div>
+                    <div class="state-card future">
+                        <h3>BigChange Solution</h3>
+                        <ul>
+                            <li><strong>Mobile App for Field Staff:</strong> Workers can see daily job lists, job locations with maps, tasks to perform, capture photos, and view notes from previous visits.</li>
+                            <li><strong>Digital Timesheets & Reporting:</strong> Digital timesheets and a powerful reporting engine for admin users to gain instant oversight of attendance.</li>
+                            <li><strong>Digital Job Sheets & Invoicing:</strong> Photos, risk assessments, and completion notes captured digitally in the field for faster invoicing.</li>
+                            <li><strong>Seamless Communication:</strong> Clear, real-time communication between the back office and field staff, ensuring everyone has the latest information instantly.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="implementation">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Your Roadmap to Success</h2>
+                    <p>A phased plan to move Mosgm Ltd toward operational excellence. The implementation timeline is typically 8-12 weeks.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 1</span>
+                            <h3>Project Initiation</h3>
+                            <p>Map the 'Golden Thread' from quote to invoice with BigChange's dedicated Implementation team.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 2</span>
+                            <h3>Data Migration</h3>
+                            <p>Extract and import clean customer and site data from your current tools into your new centralised CRM and Job Management tool.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 3</span>
+                            <h3>System Build</h3>
+                            <p>Configuring automated timesheet reporting, accident forms, and weekly vehicle checklists with photo verification.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 4</span>
+                            <h3>Structured Onboarding</h3>
+                            <p>32 hours of onboarding support throughout and unlimited access to BigChange University.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="deal" style="background-color: var(--bc-light-grey);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>BigChange Pricing</h2>
+                    <p>Transparent pricing structures tailored for the initial 6 users at Mosgm Ltd.</p>
+                    <p style="font-weight: bold; color: var(--bc-orange); margin-top: 10px;">Please note: These offers are specific to December and expire on the 31st of December.</p>
+                </div>
+                <div class="proposal-wrapper">
+                    
+                    <div class="proposal-card">
+                        <div class="price-graphic">
+                            <span class="price-new">£79.95</span>
+                            <span class="price-label">Standard License Rate</span>
+                        </div>
+                        <h3>Standard Quote</h3>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--bc-navy); margin: 15px 0;">£754.70 / month</div>
+                        <ul style="text-align: left; margin-bottom: 20px; list-style: none; font-size: 0.95rem;">
+                            <li>✅ 6x Standard Licenses (£479.70)</li>
+                            <li>🛠️ Xero Integration: £125.00 / month</li>
+                            <li>🛠️ Onboarding Package: £150.00 / month</li>
+                        </ul>
+                    </div>
+
+                    <div class="proposal-card">
+                        <div class="savings-banner">Save £3,622.80 per year vs Standard</div>
+                        <div class="price-graphic">
+                            <span class="price-old">£79.95</span>
+                            <span class="price-new">£59.95</span>
+                            <span class="price-label">Special License Rate</span>
+                        </div>
+                        <div class="savings-tag" style="background-color: #E0E7FF; color: #3730A3;">25% License Discount</div>
+                        <h3>December Offer (12mo)</h3>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--bc-navy); margin: 15px 0;">£452.80 / month</div>
+                        <ul style="text-align: left; margin-bottom: 20px; list-style: none; font-size: 0.95rem;">
+                            <li>✅ 6x Discounted Licenses (£359.70)</li>
+                            <li>🛠️ Xero Integration: £125.00 / month</li>
+                            <li>🛠️ Onboarding Package: £150.00 / month</li>
+                        </ul>
+                    </div>
+
+                    <div class="proposal-card deal">
+                        <div class="savings-banner">Save £4,740.00 per year vs Standard</div>
+                        <div class="price-graphic">
+                            <span class="price-old">£79.95</span>
+                            <span class="price-new">£59.95</span>
+                            <span class="price-label">Special License Rate</span>
+                        </div>
+                        <div class="savings-tag">Maximum Value Partnership</div>
+                        <h3>December Offer (36mo)</h3>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--bc-navy); margin: 15px 0;">£359.70 / month</div>
+                        <ul style="text-align: left; margin-bottom: 20px; list-style: none; font-size: 0.95rem;">
+                            <li>✅ 6x Discounted Licenses (£359.70)</li>
+                            <li>🎁 Xero Integration: <strong>£0.00</strong> (Waived)</li>
+                            <li>🎁 Onboarding Package: <strong>£0.00</strong> (Waived)</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer style="background-color: var(--bc-navy); color: white; padding: 60px 0; text-align: center;">
+            <p>&copy; 2025 BigChange. Prepared specifically for Mosgm Ltd.</p>
+            <p style="opacity: 0.7; margin-top: 20px;">Next Steps: Finalize commercials and phased rollout details.</p>
+        </footer>
+    </main>
+</body>
+</html>
